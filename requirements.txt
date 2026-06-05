@@ -1,0 +1,6 @@
+# M165 – NoSQL / MongoDB – Python-Abhängigkeiten
+pymongo>=4.6        # MongoDB-Treiber (Aufgaben 1-9)
+python-dotenv>=1.0  # Connection-String aus .env / Umgebungsvariable (Aufgabe 4)
+psutil>=5.9         # CPU-/RAM-Auslastung (Aufgabe 5)
+matplotlib>=3.8     # Graph der Power-Statistik (Aufgabe 5.4)
+Pillow>=10.0        # Zeichnen der Neighborhood-Polygone (Aufgabe 8)

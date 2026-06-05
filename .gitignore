@@ -1,0 +1,14 @@
+# Secrets – Connection-String niemals einchecken (Aufgabe 4)
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Entpackter DB-Dump / heruntergeladene Files
+_dump/
+downloads/
+*.png
+!docs/*.png
